@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou o Victor Assunção! 👋
 
-<!--
-**Vassuncao/Vassuncao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor em formação | 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+🔹 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou estudante de ADS com foco em desenvolvimento backend e construção de soluções práticas.
+Tenho experiência com análise de dados e resolução de problemas, e atualmente venho evoluindo minhas habilidades em desenvolvimento de software.
+
+🔹 Fundamentos
+
+Lógica de programação • Algoritmos • Estruturas de dados (básico)
+
+🔹 Projetos
+
+Em desenvolvimento...
+
+Em breve estarei adicionando projetos práticos.
+
+🔹 Contato
+
+📧 Email: victorassu1@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/víctor-assunção-235619106/
+
+🔹 Objetivo
+
+Buscando minha primeira oportunidade como estagiário em desenvolvimento de software, onde eu possa aprender, evoluir e contribuir com soluções reais.
